@@ -1,5 +1,7 @@
 ## Usage
 docker push [OPTIONS] NAME[:TAG]
+
+## Example:
 ```
 docker build -t zhamri/hello-world:1.0 .
 docker login
