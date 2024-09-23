@@ -48,7 +48,6 @@ ENTRYPOINT ["java", "-jar", "/app/myapp.jar"]
 ## Running the Docker container
 ```
 docker run -d -p 8443:8443 myapp:latest
-
 ```
 
 ## Note:
