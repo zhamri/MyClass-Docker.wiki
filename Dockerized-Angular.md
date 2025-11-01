@@ -62,3 +62,10 @@ docker run -d -p 3000:80 angular-get-api:latest
 Then open:
 - http://localhost:3000
 >You should see your Angular app running in Docker
+
+
+## Pull the Docker Image
+https://hub.docker.com/r/zhamri/angular-get-api
+```
+docker pull zhamri/angular-get-api:latest
+```
